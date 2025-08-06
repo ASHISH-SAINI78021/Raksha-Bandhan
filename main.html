@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raksha Bandhan Celebration | Thought Lab</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --festival-red: #e53935;
+      --festival-gold: #ffd700;
+      --festival-pink: #ff4081;
+      --festival-purple: #8e24aa;
+      --text-dark: #333;
+      --text-light: #fff;
+    }
+    
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fff5f5, #fff9e6);
+      margin: 0;
+      padding: 0;
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+    
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+      position: relative;
+      overflow: hidden;
+      border: 8px solid var(--festival-gold);
+    }
+    
+    .container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 10px;
+      background: linear-gradient(90deg, var(--festival-red), var(--festival-pink), var(--festival-purple));
+    }
+    
+    h1 {
+      text-align: center;
+      color: var(--festival-red);
+      font-size: 3em;
+      margin-bottom: 20px;
+      font-family: 'Great Vibes', cursive;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    h2 {
+      color: var(--festival-purple);
+      margin-top: 40px;
+      padding: 10px 15px;
+      border-radius: 8px;
+      background-color: rgba(142, 36, 170, 0.1);
+      display: inline-block;
+      font-size: 1.8em;
+    }
+    
+    .date-banner {
+      background: linear-gradient(90deg, var(--festival-red), var(--festival-pink));
+      color: white;
+      text-align: center;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 30px 0;
+      font-size: 1.3em;
+      font-weight: 600;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 25px 0;
+    }
+    
+    ul li {
+      margin: 15px 0;
+      font-size: 1.1em;
+      background: #fff9f9;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+      position: relative;
+      border-left: 4px solid var(--festival-pink);
+    }
+    
+    ul li:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    }
+    
+    ul li::before {
+      content: "🎀";
+      margin-right: 10px;
+      font-size: 1.2em;
+    }
+    
+    .highlight {
+      background: linear-gradient(135deg, #fff0f5, #fff9e6);
+      padding: 25px;
+      margin: 30px 0;
+      border-radius: 15px;
+      border: 2px dashed var(--festival-gold);
+      position: relative;
+      text-align: center;
+    }
+    
+    .btn {
+      display: inline-block;
+      background: linear-gradient(45deg, var(--festival-red), var(--festival-pink));
+      color: white;
+      padding: 15px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.2em;
+      margin: 20px 0;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+    
+    .decoration {
+      position: absolute;
+      opacity: 0.1;
+      z-index: 0;
+    }
+    
+    .rakhi-img {
+      max-width: 200px;
+      margin: 20px auto;
+      display: block;
+      animation: float 4s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+    
+    .footer {
+      text-align: center;
+      margin-top: 50px;
+      font-weight: 600;
+      color: #555;
+      padding: 20px;
+      background: rgba(255, 245, 245, 0.7);
+      border-radius: 10px;
+    }
+    
+    @media (max-width: 768px) {
+      .container {
+        padding: 25px;
+        margin: 20px;
+      }
+      
+      h1 {
+        font-size: 2.2em;
+      }
+      
+      .rakhi-img {
+        max-width: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container animate__animated animate__fadeIn">
+    <!-- <img src="https://i.imgur.com/JQJxZ7a.png" alt="Rakhi decoration" class="rakhi-img"> -->
+    
+    <h1 class="animate__animated animate__bounceIn">Raksha Bandhan Celebration</h1>
+    
+    <div class="date-banner animate__animated animate__fadeIn animate__delay-1s">
+      🎉 Rakhi Making Competition 🎉<br>
+      August 7, 2025 | Thought Lab
+    </div>
+    
+    <p class="animate__animated animate__fadeIn animate__delay-1s">Celebrate the sacred bond of love between siblings at Thought Lab's special Raksha Bandhan event! Join us for a day filled with creativity, tradition, and joy.</p>
+    
+    <h2 class="animate__animated animate__fadeIn animate__delay-1s">🌟 Competition Details</h2>
+    <ul>
+      <li class="animate__animated animate__fadeInLeft">🕒 Time: 4:00 PM - 5:00 PM</li>
+      <li class="animate__animated animate__fadeInLeft animate__delay-1s">📍 Venue: Thought Lab Wisdom Hall</li>
+      <li class="animate__animated animate__fadeInLeft animate__delay-1s">🎨 Materials will be provided (you can bring your own too)</li>
+      <li class="animate__animated animate__fadeInLeft animate__delay-2s">🏆 Exciting prizes for most creative designs</li>
+      <!-- <li class="animate__animated animate__fadeInLeft animate__delay-2s">📸 Photo booth with traditional props</li> -->
+      <li class="animate__animated animate__fadeInLeft animate__delay-3s">🍬 Special sweets and refreshments</li>
+    </ul>
+    
+    <h2 class="animate__animated animate__fadeIn animate__delay-2s">📜 Competition Rules</h2>
+    <ul>
+      <li class="animate__animated animate__fadeInRight">⏳ 60 minutes to complete your rakhi</li>
+      <li class="animate__animated animate__fadeInRight animate__delay-1s">👥 Individual participation (teamwork not allowed)</li>
+      <li class="animate__animated animate__fadeInRight animate__delay-1s">🌿 Eco-friendly materials encouraged</li>
+      <li class="animate__animated animate__fadeInRight animate__delay-2s">🎯 Judging based on creativity, craftsmanship, and originality</li>
+    </ul>
+    
+    <div class="highlight animate__animated animate__pulse animate__delay-3s">
+      <h2>Special Attraction!</h2>
+      <p>All participants will get a chance to tie their handmade rakhis to our special "Tree of Bonds" installation!</p>
+      <p>Don't miss this beautiful photo opportunity with your creation.</p>
+    </div>
+    
+    <div style="text-align: center;" class="animate__animated animate__fadeIn animate__delay-4s">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSc8TNkKpWjNwHKzbmETjLeZTCF7axuZo0Kk1KrWYXAaF1yetg/viewform" class="btn" target="_blank">
+        Register Now for Rakhi Competition
+      </a>
+      <p>Registration deadline: August 6, 2025</p>
+    </div>
+    
+    <div class="footer animate__animated animate__fadeIn animate__delay-4s">
+      Let's celebrate the spirit of Raksha Bandhan together!<br>
+      For queries, contact: 12213075@nitkkr.ac.in | Phone: +91 9416540289
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const animateElements = document.querySelectorAll('.animate__animated');
+      
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const animation = entry.target.getAttribute('class').match(/animate__\w+/)[0];
+            entry.target.classList.add(animation);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1
+      });
+      
+      animateElements.forEach(element => {
+        observer.observe(element);
+      });
+    });
+  </script>
+</body>
+</html>
